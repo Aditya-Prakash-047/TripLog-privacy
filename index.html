@@ -1,177 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>TripLog</title>
-
-    <meta
-        name="description"
-        content="TripLog — record your journeys, trace your routes, and keep your trips organized."
-    >
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family:
-                -apple-system,
-                BlinkMacSystemFont,
-                "Segoe UI",
-                Roboto,
-                Helvetica,
-                Arial,
-                sans-serif;
-            background: #f7f9fc;
-            color: #172033;
-        }
-
-        header {
-            padding: 70px 20px 60px;
-            text-align: center;
-            background: #ffffff;
-            border-bottom: 1px solid #e8ebf0;
-        }
-
-        .logo {
-            width: 72px;
-            height: 72px;
-            margin: 0 auto 20px;
-            border-radius: 18px;
-            overflow: hidden;
-        }
-        
-        .logo img {
-            width: 100%;
-            height: 100%;
-            display: block;
-            object-fit: cover;
-        }
-        
-        h1 {
-            margin: 0;
-            font-size: 42px;
-            letter-spacing: -1px;
-        }
-
-        .tagline {
-            margin: 14px 0 0;
-            color: #667085;
-            font-size: 18px;
-        }
-
-        main {
-            max-width: 850px;
-            margin: 50px auto;
-            padding: 0 20px;
-        }
-
-        .card {
-            background: #ffffff;
-            border: 1px solid #e8ebf0;
-            border-radius: 18px;
-            padding: 30px;
-            margin-bottom: 20px;
-        }
-
-        h2 {
-            margin-top: 0;
-            font-size: 24px;
-        }
-
-        p {
-            line-height: 1.7;
-            color: #475467;
-        }
-
-        a {
-            color: #172033;
-            font-weight: 600;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        footer {
-            text-align: center;
-            padding: 40px 20px;
-            color: #98a2b3;
-            font-size: 14px;
-        }
-
-        @media (max-width: 600px) {
-            header {
-                padding: 50px 20px;
-            }
-
-            h1 {
-                font-size: 34px;
-            }
-
-            .card {
-                padding: 22px;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TripLog — Record the journey</title>
+  <meta name="description" content="TripLog detects and records your trips, traces your routes on a map and keeps every journey organised. Built by Aditya Prakash, BloomScript Technologies.">
+  <meta name="theme-color" content="#009688">
+  <link rel="icon" href="assets/triplog-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-
 <body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="./"><img src="assets/triplog-icon.png" alt=""><span>TripLog</span></a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="./" aria-current="page">About</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
 
-<header>
-    <div class="logo">
-        <img src="assets/triplog-icon.png" alt="TripLog">
+  <section class="hero">
+    <div class="hero-inner">
+      <img class="app-icon" src="assets/triplog-icon.png" alt="TripLog app icon">
+      <span class="eyebrow">Android app</span>
+      <h1>Your journeys,<br>mapped.</h1>
+      <p>TripLog turns everyday travel into a clear, organised journal. It notices when a trip starts and ends, traces your route on the map, and lets you add how you travelled and who you were with.</p>
+    </div>
+  </section>
+
+  <main>
+    <div class="card">
+      <p class="eyebrow-label">About the app</p>
+      <h2>Record the journey — and remember it</h2>
+      <p>Whether you walk, cycle, ride, drive or take the bus, TripLog keeps a tidy record of every trip: the route, distance, duration, start and destination, plus optional details like mode of transport, companions and notes.</p>
+      <p>TripLog was originally built for the Smart India Hackathon to make collecting real-world travel data effortless. It is designed to be light on battery, honest about data and simple enough to just leave running.</p>
     </div>
 
-    <h1>TripLog</h1>
+    <h2 class="section-title">What you can do</h2>
+    <div class="grid">
+      <div class="feature"><div class="ico" aria-hidden="true">◎</div><h3>Automatic detection</h3><p>TripLog notices sustained movement and starts a trip for you — or start and stop manually.</p></div>
+      <div class="feature"><div class="ico" aria-hidden="true">⤳</div><h3>Routes on the map</h3><p>Every recorded trip is drawn on an OpenStreetMap-based map you can revisit.</p></div>
+      <div class="feature"><div class="ico" aria-hidden="true">✎</div><h3>Add the details</h3><p>Tag mode of transport, companions and a quick note when you confirm a trip.</p></div>
+      <div class="feature"><div class="ico" aria-hidden="true">☁</div><h3>Safely backed up</h3><p>Confirmed trips sync to the cloud under an anonymous ID — no sign-up needed.</p></div>
+    </div>
 
-    <p class="tagline">
-        Record the journey.
-    </p>
-</header>
+    <h2 class="section-title">Who built it</h2>
+    <div class="card">
+      <div class="dev">
+        <div class="avatar" aria-hidden="true">AP</div>
+        <div>
+          <h3>Aditya Prakash</h3>
+          <div class="role">Flutter Developer</div>
+        </div>
+      </div>
+      <p style="margin-top:14px">Flutter Developer focused on building modern, user-friendly applications.</p>
+      <div class="company">Part of <strong>BloomScript Technologies</strong> — delivering scalable and user-centric digital solutions.</div>
+      <a class="btn" href="https://bloom-script-tech.vercel.app/portfolio" target="_blank" rel="noopener">Explore Our Work ↗</a>
+    </div>
 
-<main>
+    <div class="card">
+      <p class="eyebrow-label">Privacy</p>
+      <h2>Honest about your data</h2>
+      <p>TripLog uses your location only while the app is in use, never shows ads and never sells your data. You can delete any trip from the app at any time.</p>
+      <a class="btn ghost" href="privacy-policy.html">Read the Privacy Policy</a>
+    </div>
+  </main>
 
-    <section class="card">
-        <h2>Your journeys, mapped.</h2>
-
-        <p>
-            TripLog is a personal journey and route-recording application
-            designed to help you record the paths you travel and visualize
-            your journeys on an interactive map.
-        </p>
-
-        <p>
-            Whether you're walking, cycling, riding, driving, or exploring
-            somewhere new, TripLog helps you keep a record of the journey.
-        </p>
-    </section>
-
-    <section class="card">
-        <h2>Privacy</h2>
-
-        <p>
-            TripLog respects your privacy. Location information is used to
-            provide journey recording, route visualization, and related
-            map functionality.
-        </p>
-
-        <p>
-            Read our full
-            <a href="privacy-policy.html">Privacy Policy</a>.
-        </p>
-    </section>
-
-</main>
-
-<footer>
-    © 2026 TripLog. All rights reserved.
-</footer>
-
+  <footer>
+    <div class="footer-inner">
+      <span>© 2026 TripLog · Aditya Prakash, BloomScript Technologies</span>
+      <nav>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:aditya.prakash4719@gmail.com">Contact</a>
+        <a href="https://bloom-script-tech.vercel.app/" target="_blank" rel="noopener">BloomScript</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
